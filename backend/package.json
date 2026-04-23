@@ -1,0 +1,28 @@
+{
+  "name": "unified-service-marketplace-backend",
+  "version": "1.0.0",
+  "description": "Modular REST API backend for the Unified Service Marketplace.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js"
+  },
+  "keywords": [
+    "express",
+    "firebase",
+    "firestore",
+    "marketplace",
+    "rest-api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "firebase-admin": "^13.0.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0"
+  }
+}
